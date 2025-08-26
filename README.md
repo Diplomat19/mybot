@@ -1,0 +1,2 @@
+# mybot
+huquqiy_murojaat
